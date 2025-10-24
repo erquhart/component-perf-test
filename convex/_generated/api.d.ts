@@ -10,6 +10,9 @@
 
 import type * as http from "../http.js";
 import type * as myFunctions from "../myFunctions.js";
+import type * as testComponent__generated_api from "../testComponent/_generated/api.js";
+import type * as testComponent__generated_server from "../testComponent/_generated/server.js";
+import type * as testComponent_myFunctions from "../testComponent/myFunctions.js";
 
 import type {
   ApiFromModules,
@@ -28,6 +31,9 @@ import type {
 declare const fullApi: ApiFromModules<{
   http: typeof http;
   myFunctions: typeof myFunctions;
+  "testComponent/_generated/api": typeof testComponent__generated_api;
+  "testComponent/_generated/server": typeof testComponent__generated_server;
+  "testComponent/myFunctions": typeof testComponent_myFunctions;
 }>;
 declare const fullApiWithMounts: typeof fullApi;
 
@@ -41,6 +47,11 @@ export declare const internal: FilterApi<
 >;
 
 export declare const components: {
+  test: {
+    myFunctions: {
+      noop: FunctionReference<"query", "internal", {}, any>;
+    };
+  };
   agent: {
     apiKeys: {
       destroy: FunctionReference<

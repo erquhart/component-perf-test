@@ -1,16 +1,20 @@
 {
   "name": "component-perf-test",
+  "type": "module",
   "private": true,
   "version": "0.0.0",
   "scripts": {
     "dev": "convex dev",
     "predev": "convex dev --until-success && convex dashboard",
     "logs": "convex logs",
-    "lint": "tsc -p convex && eslint . --report-unused-disable-directives --max-warnings 0"
+    "lint": "tsc -p convex && eslint . --report-unused-disable-directives --max-warnings 0",
+    "test1": "node test.js 1",
+    "test2": "node test.js 2"
   },
   "dependencies": {
     "@convex-dev/agent": "^0.2.11",
-    "convex": "^1.28.0"
+    "convex": "^1.28.0",
+    "dotenv": "^17.2.3"
   },
   "devDependencies": {
     "@convex-dev/eslint-plugin": "^1.0.0",
