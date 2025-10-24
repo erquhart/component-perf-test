@@ -9,6 +9,7 @@
     "lint": "tsc -p convex && eslint . --report-unused-disable-directives --max-warnings 0"
   },
   "dependencies": {
+    "@convex-dev/agent": "^0.2.11",
     "convex": "^1.28.0"
   },
   "devDependencies": {
